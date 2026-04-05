@@ -1,0 +1,64 @@
+{
+  "expectations": [
+    {
+      "text": "skill-chain.md file exists",
+      "passed": true,
+      "evidence": "File exists at .agents/skills/skill-chain.md"
+    },
+    {
+      "text": "Inventory table lists all skills",
+      "passed": true,
+      "evidence": "All 40 skills found in inventory"
+    },
+    {
+      "text": "Total skill count matches actual",
+      "passed": true,
+      "evidence": "Total count accurate: 40 skills"
+    },
+    {
+      "text": "Mermaid dependency graph present and valid",
+      "passed": true,
+      "evidence": "Mermaid graph present with subgraphs and connections"
+    },
+    {
+      "text": "Chain Details with per-skill relationship tables",
+      "passed": true,
+      "evidence": "Chain Details present with 27 skill breakdowns and 3/3 relationship types"
+    },
+    {
+      "text": "Category Groups organized by prefix",
+      "passed": true,
+      "evidence": "Category Groups present with 5 expected categories"
+    },
+    {
+      "text": "Orphan Skills section present",
+      "passed": true,
+      "evidence": "Orphan Skills section present"
+    },
+    {
+      "text": "memory-evolving is upstream for all workflow skills",
+      "passed": true,
+      "evidence": "memory-evolving correctly marked as upstream for all workflow skills"
+    },
+    {
+      "text": "verification-gate downstream for code-producing workflows",
+      "passed": true,
+      "evidence": "verification-gate correctly marked as downstream for all code-producing workflows"
+    },
+    {
+      "text": "Design pipeline (taste → stitch → frontend → shadcn) documented",
+      "passed": true,
+      "evidence": "Design pipeline (taste → stitch → frontend → shadcn) present"
+    },
+    {
+      "text": "Auto-generated header with timestamp",
+      "passed": true,
+      "evidence": "Auto-generated header with timestamp present"
+    },
+    {
+      "text": "No skill directory missed from output",
+      "passed": true,
+      "evidence": "All 40 skills accounted for"
+    }
+  ]
+}

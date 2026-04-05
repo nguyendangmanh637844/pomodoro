@@ -1,0 +1,40 @@
+services:
+  pomodoro:
+    build:
+      context: .
+      target: production
+    container_name: pomodoro-app
+    ports:
+      - "3000:8080"
+    restart: unless-stopped
+
+    # Security hardening
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    volumes:
+      - type: tmpfs
+        target: /tmp
+      - type: tmpfs
+        target: /var/cache/nginx
+        tmpfs:
+          mode: 01777
+      - type: tmpfs
+        target: /var/run
+        tmpfs:
+          mode: 01777
+      - type: tmpfs
+        target: /var/log/nginx
+        tmpfs:
+          mode: 01777
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_BIND_SERVICE
+
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 128M

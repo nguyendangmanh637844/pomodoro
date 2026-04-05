@@ -1,0 +1,22 @@
+[
+  {"query": "map skill", "should_trigger": true},
+  {"query": "liên kết skills", "should_trigger": true},
+  {"query": "skill chain", "should_trigger": true},
+  {"query": "skill relationships", "should_trigger": true},
+  {"query": "cập nhật skill chain", "should_trigger": true},
+  {"query": "skill graph", "should_trigger": true},
+  {"query": "skill dependencies", "should_trigger": true},
+  {"query": "show me how my skills are connected", "should_trigger": true},
+  {"query": "I just added a new skill, can you update the relationship map?", "should_trigger": true},
+  {"query": "regenerate the skill dependency graph for me", "should_trigger": true},
+  {"query": "create a new skill for docker deployment", "should_trigger": false},
+  {"query": "fix the bug in my login page", "should_trigger": false},
+  {"query": "optimize my prompt for generating UI", "should_trigger": false},
+  {"query": "run my e2e tests", "should_trigger": false},
+  {"query": "help me write a Spring Boot controller", "should_trigger": false},
+  {"query": "extract design tokens from this website", "should_trigger": false},
+  {"query": "remember that I prefer TypeScript over JavaScript", "should_trigger": false},
+  {"query": "create a PDF report from this data", "should_trigger": false},
+  {"query": "refactor this component to use shadcn/ui", "should_trigger": false},
+  {"query": "what skills do I have installed?", "should_trigger": false}
+]
